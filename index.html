@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mermer Silim Makinesi Uzaktan Kontrol</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Mermer Silim Makinesi Kontrol Paneli</h1>
+
+        <div class="control-group">
+            <h2>Durum</h2>
+            <div id="status-indicator" class="status-off">Beklemede</div>
+        </div>
+
+        <div class="control-group">
+            <h2>Ana Kontroller</h2>
+            <button id="power-btn" class="btn">Güç Aç/Kapat</button>
+            <button id="start-btn" class="btn btn-start">Başlat</button>
+            <button id="stop-btn" class="btn btn-stop">Durdur</button>
+        </div>
+
+        <div class="control-group">
+            <h2>Hız Ayarı</h2>
+            <input type="range" id="speed-slider" min="0" max="100" value="50">
+            <span id="speed-value">50%</span>
+        </div>
+
+        <div class="control-group">
+            <h2>Ekipman</h2>
+            <button id="water-pump-btn" class="btn">Su Pompası Aç/Kapat</button>
+        </div>
+
+        <div class="control-group">
+            <button id="emergency-stop-btn" class="btn btn-emergency">ACİL DURDURMA</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

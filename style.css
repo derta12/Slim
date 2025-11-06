@@ -1,0 +1,123 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 400px;
+    text-align: center;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #555;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 5px;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+.control-group {
+    margin-bottom: 25px;
+}
+
+#status-indicator {
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 1.2em;
+    font-weight: bold;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.status-off {
+    background-color: #6c757d;
+    color: white;
+}
+
+.status-on {
+    background-color: #28a745;
+    color: white;
+}
+
+.status-running {
+    background-color: #007bff;
+    color: white;
+}
+
+.status-error {
+    background-color: #dc3545;
+    color: white;
+}
+
+.btn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    margin: 5px;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #0056b3;
+}
+
+.btn.active {
+    background-color: #28a745;
+}
+
+.btn-start {
+    background-color: #28a745;
+}
+
+.btn-start:hover {
+    background-color: #218838;
+}
+
+.btn-stop {
+    background-color: #ffc107;
+    color: #333;
+}
+
+.btn-stop:hover {
+    background-color: #e0a800;
+}
+
+.btn-emergency {
+    background-color: #dc3545;
+    font-weight: bold;
+    width: 100%;
+    padding: 15px;
+    font-size: 1.2em;
+}
+
+.btn-emergency:hover {
+    background-color: #c82333;
+}
+
+#speed-slider {
+    width: 80%;
+    cursor: pointer;
+}
+
+#speed-value {
+    font-size: 1.1em;
+    font-weight: bold;
+    margin-left: 10px;
+}
